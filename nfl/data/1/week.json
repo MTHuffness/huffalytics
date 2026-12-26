@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24T17:49:55.024137-07:00",
+ "as_of": "2026-12-26T10:09:29.011419-07:00",
  "season": 2026,
  "week": 1,
  "slate": {
@@ -771,7 +771,7 @@
     "team": "GB",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
     "game_id": "2026_01_GB_MIN",
-    "proj": "14.4",
+    "proj": "14.5",
     "bar": "75",
     "act": "19.5",
     "cls": "text-success",
@@ -1090,7 +1090,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
     "game_id": "2026_01_CHI_CAR",
     "proj": "12.7",
-    "bar": "62",
+    "bar": "61",
     "act": "32.4",
     "cls": "text-success",
     "inj": null
@@ -1119,8 +1119,8 @@
     "team": "DAL",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
     "game_id": "2026_01_DAL_NYG",
-    "proj": "12.2",
-    "bar": "59",
+    "proj": "12.4",
+    "bar": "60",
     "act": "24.2",
     "cls": "text-success",
     "inj": null
@@ -1132,8 +1132,8 @@
     "team": "GB",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
     "game_id": "2026_01_GB_MIN",
-    "proj": "11.2",
-    "bar": "54",
+    "proj": "11.3",
+    "bar": "55",
     "act": null,
     "cls": null,
     "inj": null
@@ -1153,6 +1153,19 @@
    },
    {
     "rank": 18,
+    "pid": "00-0039165",
+    "name": "Zach Charbonnet",
+    "team": "SEA",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+    "game_id": "2026_01_NE_SEA",
+    "proj": "11.0",
+    "bar": "53",
+    "act": null,
+    "cls": null,
+    "inj": null
+   },
+   {
+    "rank": 19,
     "pid": "00-0036139",
     "name": "Rico Dowdle",
     "team": "PIT",
@@ -1162,19 +1175,6 @@
     "bar": "53",
     "act": "4.1",
     "cls": "text-danger",
-    "inj": null
-   },
-   {
-    "rank": 19,
-    "pid": "00-0039165",
-    "name": "Zach Charbonnet",
-    "team": "SEA",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-    "game_id": "2026_01_NE_SEA",
-    "proj": "10.9",
-    "bar": "53",
-    "act": null,
-    "cls": null,
     "inj": null
    },
    {
@@ -1283,19 +1283,6 @@
    },
    {
     "rank": 28,
-    "pid": "00-0037157",
-    "name": "Bam Knight",
-    "team": "ARI",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-    "game_id": "2026_01_ARI_LAC",
-    "proj": "9.8",
-    "bar": "47",
-    "act": null,
-    "cls": null,
-    "inj": null
-   },
-   {
-    "rank": 29,
     "pid": "00-0037197",
     "name": "Isiah Pacheco",
     "team": "DET",
@@ -1308,7 +1295,7 @@
     "inj": null
    },
    {
-    "rank": 30,
+    "rank": 29,
     "pid": "00-0040730",
     "name": "RJ Harvey",
     "team": "DEN",
@@ -1321,20 +1308,7 @@
     "inj": null
    },
    {
-    "rank": 31,
-    "pid": "00-0037263",
-    "name": "Tyler Allgeier",
-    "team": "ARI",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-    "game_id": "2026_01_ARI_LAC",
-    "proj": "9.1",
-    "bar": "44",
-    "act": "9.0",
-    "cls": "text-danger",
-    "inj": null
-   },
-   {
-    "rank": 32,
+    "rank": 30,
     "pid": "00-0040583",
     "name": "Woody Marks",
     "team": "HOU",
@@ -1347,7 +1321,7 @@
     "inj": null
    },
    {
-    "rank": 33,
+    "rank": 31,
     "pid": "00-0039874",
     "name": "Jaylen Wright",
     "team": "MIA",
@@ -1360,20 +1334,33 @@
     "inj": null
    },
    {
-    "rank": 34,
+    "rank": 32,
     "pid": "00-0040236",
     "name": "Kyle Monangai",
     "team": "CHI",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
     "game_id": "2026_01_CHI_CAR",
-    "proj": "8.5",
+    "proj": "8.4",
     "bar": "41",
     "act": "20.4",
     "cls": "text-success",
     "inj": null
    },
    {
-    "rank": 35,
+    "rank": 33,
+    "pid": "00-0037263",
+    "name": "Tyler Allgeier",
+    "team": "ARI",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+    "game_id": "2026_01_ARI_LAC",
+    "proj": "8.3",
+    "bar": "40",
+    "act": "9.0",
+    "cls": "text-success",
+    "inj": null
+   },
+   {
+    "rank": 34,
     "pid": "00-0036973",
     "name": "Travis Etienne",
     "team": "NO",
@@ -1386,7 +1373,7 @@
     "inj": null
    },
    {
-    "rank": 36,
+    "rank": 35,
     "pid": "00-0040784",
     "name": "Quinshon Judkins",
     "team": "CLE",
@@ -1399,13 +1386,26 @@
     "inj": null
    },
    {
-    "rank": 37,
+    "rank": 36,
     "pid": "00-0036924",
     "name": "Michael Carter",
     "team": "TEN",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
     "game_id": "2026_01_NYJ_TEN",
     "proj": "7.9",
+    "bar": "38",
+    "act": null,
+    "cls": null,
+    "inj": null
+   },
+   {
+    "rank": 37,
+    "pid": "00-0037157",
+    "name": "Bam Knight",
+    "team": "ARI",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+    "game_id": "2026_01_ARI_LAC",
+    "proj": "7.8",
     "bar": "38",
     "act": null,
     "cls": null,
@@ -1439,6 +1439,19 @@
    },
    {
     "rank": 40,
+    "pid": "00-0038551",
+    "name": "Kendre Miller",
+    "team": "DAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+    "game_id": "2026_01_DAL_NYG",
+    "proj": "6.7",
+    "bar": "32",
+    "act": "9.0",
+    "cls": "text-success",
+    "inj": null
+   },
+   {
+    "rank": 41,
     "pid": "00-0033526",
     "name": "Samaje Perine",
     "team": "CIN",
@@ -1451,33 +1464,7 @@
     "inj": null
    },
    {
-    "rank": 41,
-    "pid": "00-0038551",
-    "name": "Kendre Miller",
-    "team": "DAL",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-    "game_id": "2026_01_DAL_NYG",
-    "proj": "6.6",
-    "bar": "32",
-    "act": "9.0",
-    "cls": "text-success",
-    "inj": null
-   },
-   {
     "rank": 42,
-    "pid": "00-0033699",
-    "name": "Austin Ekeler",
-    "team": "WAS",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-    "game_id": "2026_01_WAS_PHI",
-    "proj": "6.4",
-    "bar": "31",
-    "act": null,
-    "cls": null,
-    "inj": null
-   },
-   {
-    "rank": 43,
     "pid": "00-0038797",
     "name": "Emanuel Wilson",
     "team": "SEA",
@@ -1492,6 +1479,19 @@
      "cls": "bg-secondary-subtle text-secondary",
      "title": "Full practice · Hamstring"
     }
+   },
+   {
+    "rank": 43,
+    "pid": "00-0033699",
+    "name": "Austin Ekeler",
+    "team": "WAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+    "game_id": "2026_01_WAS_PHI",
+    "proj": "6.4",
+    "bar": "31",
+    "act": null,
+    "cls": null,
+    "inj": null
    },
    {
     "rank": 44,
@@ -1564,33 +1564,33 @@
    },
    {
     "rank": 49,
-    "pid": "00-0040162",
-    "name": "Dylan Sampson",
-    "team": "CLE",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-    "game_id": "2026_01_CLE_JAX",
-    "proj": "5.6",
-    "bar": "27",
-    "act": "0.0",
-    "cls": "text-danger",
-    "inj": null
-   },
-   {
-    "rank": 50,
-    "pid": "00-0035537",
-    "name": "Ty Johnson",
-    "team": "BUF",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-    "game_id": "2026_01_BUF_HOU",
-    "proj": "5.6",
-    "bar": "27",
-    "act": null,
-    "cls": null,
+    "pid": "00-0041027",
+    "name": "Jeremiyah Love",
+    "team": "ARI",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+    "game_id": "2026_01_ARI_LAC",
+    "proj": "5.8",
+    "bar": "28",
+    "act": "13.0",
+    "cls": "text-success",
     "inj": {
      "label": "Q",
      "cls": "text-bg-warning",
-     "title": "Questionable · Limited Participation in Practice · Hamstring"
+     "title": "Questionable · Limited Participation in Practice · Ankle"
     }
+   },
+   {
+    "rank": 50,
+    "pid": "00-0038738",
+    "name": "Hunter Luepke",
+    "team": "DAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+    "game_id": "2026_01_DAL_NYG",
+    "proj": "5.7",
+    "bar": "28",
+    "act": "0.7",
+    "cls": "text-danger",
+    "inj": null
    }
   ],
   "WR": [
@@ -1648,7 +1648,7 @@
     "team": "GB",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
     "game_id": "2026_01_GB_MIN",
-    "proj": "16.1",
+    "proj": "16.2",
     "bar": "75",
     "act": "32.7",
     "cls": "text-success",
@@ -1764,6 +1764,19 @@
    },
    {
     "rank": 13,
+    "pid": "00-0036358",
+    "name": "CeeDee Lamb",
+    "team": "DAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+    "game_id": "2026_01_DAL_NYG",
+    "proj": "12.4",
+    "bar": "58",
+    "act": "15.4",
+    "cls": "text-success",
+    "inj": null
+   },
+   {
+    "rank": 14,
     "pid": "00-0037239",
     "name": "Chris Olave",
     "team": "NO",
@@ -1776,7 +1789,7 @@
     "inj": null
    },
    {
-    "rank": 14,
+    "rank": 15,
     "pid": "00-0041523",
     "name": "Caleb Douglas",
     "team": "MIA",
@@ -1789,7 +1802,7 @@
     "inj": null
    },
    {
-    "rank": 15,
+    "rank": 16,
     "pid": "00-0035640",
     "name": "DK Metcalf",
     "team": "PIT",
@@ -1802,20 +1815,20 @@
     "inj": null
    },
    {
-    "rank": 16,
-    "pid": "00-0036358",
-    "name": "CeeDee Lamb",
+    "rank": 17,
+    "pid": "00-0037247",
+    "name": "George Pickens",
     "team": "DAL",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
     "game_id": "2026_01_DAL_NYG",
     "proj": "11.5",
     "bar": "53",
-    "act": "15.4",
-    "cls": "text-success",
+    "act": "5.8",
+    "cls": "text-danger",
     "inj": null
    },
    {
-    "rank": 17,
+    "rank": 18,
     "pid": "00-0036410",
     "name": "Tee Higgins",
     "team": "CIN",
@@ -1832,7 +1845,7 @@
     }
    },
    {
-    "rank": 18,
+    "rank": 19,
     "pid": "00-0040124",
     "name": "Tetairoa McMillan",
     "team": "CAR",
@@ -1845,7 +1858,7 @@
     "inj": null
    },
    {
-    "rank": 19,
+    "rank": 20,
     "pid": "00-0038606",
     "name": "Parker Washington",
     "team": "JAX",
@@ -1855,19 +1868,6 @@
     "bar": "50",
     "act": "19.3",
     "cls": "text-success",
-    "inj": null
-   },
-   {
-    "rank": 20,
-    "pid": "00-0037247",
-    "name": "George Pickens",
-    "team": "DAL",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-    "game_id": "2026_01_DAL_NYG",
-    "proj": "10.6",
-    "bar": "49",
-    "act": "5.8",
-    "cls": "text-danger",
     "inj": null
    },
    {
@@ -2001,6 +2001,19 @@
    },
    {
     "rank": 30,
+    "pid": "00-0039410",
+    "name": "Ryan Flournoy",
+    "team": "DAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+    "game_id": "2026_01_DAL_NYG",
+    "proj": "9.3",
+    "bar": "43",
+    "act": "4.2",
+    "cls": "text-danger",
+    "inj": null
+   },
+   {
+    "rank": 31,
     "pid": "00-0039491",
     "name": "Jalen Coker",
     "team": "CAR",
@@ -2013,7 +2026,7 @@
     "inj": null
    },
    {
-    "rank": 31,
+    "rank": 32,
     "pid": "00-0036912",
     "name": "DeVonta Smith",
     "team": "PHI",
@@ -2026,7 +2039,7 @@
     "inj": null
    },
    {
-    "rank": 32,
+    "rank": 33,
     "pid": "00-0035535",
     "name": "Darius Slayton",
     "team": "MIN",
@@ -2039,7 +2052,7 @@
     "inj": null
    },
    {
-    "rank": 33,
+    "rank": 34,
     "pid": "00-0041525",
     "name": "Chris Bell",
     "team": "MIA",
@@ -2048,19 +2061,6 @@
     "proj": "8.6",
     "bar": "40",
     "act": "3.5",
-    "cls": "text-danger",
-    "inj": null
-   },
-   {
-    "rank": 34,
-    "pid": "00-0039410",
-    "name": "Ryan Flournoy",
-    "team": "DAL",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-    "game_id": "2026_01_DAL_NYG",
-    "proj": "8.6",
-    "bar": "40",
-    "act": "4.2",
     "cls": "text-danger",
     "inj": null
    },
@@ -2321,19 +2321,6 @@
    },
    {
     "rank": 54,
-    "pid": "00-0033891",
-    "name": "Zay Jones",
-    "team": "ARI",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-    "game_id": "2026_01_ARI_LAC",
-    "proj": "6.6",
-    "bar": "31",
-    "act": null,
-    "cls": null,
-    "inj": null
-   },
-   {
-    "rank": 55,
     "pid": "00-0040718",
     "name": "Travis Hunter",
     "team": "JAX",
@@ -2346,7 +2333,7 @@
     "inj": null
    },
    {
-    "rank": 56,
+    "rank": 55,
     "pid": "00-0030279",
     "name": "Keenan Allen",
     "team": "SF",
@@ -2356,6 +2343,19 @@
     "bar": "30",
     "act": "9.2",
     "cls": "text-success",
+    "inj": null
+   },
+   {
+    "rank": 56,
+    "pid": "00-0033891",
+    "name": "Zay Jones",
+    "team": "ARI",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+    "game_id": "2026_01_ARI_LAC",
+    "proj": "6.3",
+    "bar": "29",
+    "act": null,
+    "cls": null,
     "inj": null
    },
    {
@@ -2412,19 +2412,6 @@
    },
    {
     "rank": 61,
-    "pid": "00-0038618",
-    "name": "Xavier Hutchinson",
-    "team": "HOU",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-    "game_id": "2026_01_BUF_HOU",
-    "proj": "5.9",
-    "bar": "27",
-    "act": "6.2",
-    "cls": "text-success",
-    "inj": null
-   },
-   {
-    "rank": 62,
     "pid": "00-0036849",
     "name": "Tutu Atwell",
     "team": "LA",
@@ -2437,7 +2424,7 @@
     "inj": null
    },
    {
-    "rank": 63,
+    "rank": 62,
     "pid": "00-0040867",
     "name": "Makai Lemon",
     "team": "PHI",
@@ -2446,6 +2433,19 @@
     "proj": "5.7",
     "bar": "27",
     "act": "2.5",
+    "cls": "text-danger",
+    "inj": null
+   },
+   {
+    "rank": 63,
+    "pid": "00-0039849",
+    "name": "Marvin Harrison Jr.",
+    "team": "HOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+    "game_id": "2026_01_BUF_HOU",
+    "proj": "5.7",
+    "bar": "26",
+    "act": "4.3",
     "cls": "text-danger",
     "inj": null
    },
@@ -2508,7 +2508,7 @@
     "team": "SEA",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
     "game_id": "2026_01_NE_SEA",
-    "proj": "5.5",
+    "proj": "5.6",
     "bar": "26",
     "act": "5.5",
     "cls": "text-danger",
@@ -2542,6 +2542,19 @@
    },
    {
     "rank": 71,
+    "pid": "00-0038618",
+    "name": "Xavier Hutchinson",
+    "team": "HOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+    "game_id": "2026_01_BUF_HOU",
+    "proj": "5.5",
+    "bar": "26",
+    "act": "6.2",
+    "cls": "text-success",
+    "inj": null
+   },
+   {
+    "rank": 72,
     "pid": "00-0036407",
     "name": "Jerry Jeudy",
     "team": "CLE",
@@ -2554,7 +2567,7 @@
     "inj": null
    },
    {
-    "rank": 72,
+    "rank": 73,
     "pid": "00-0040870",
     "name": "Ja'Kobi Lane",
     "team": "BAL",
@@ -2563,19 +2576,6 @@
     "proj": "5.4",
     "bar": "25",
     "act": "2.1",
-    "cls": "text-danger",
-    "inj": null
-   },
-   {
-    "rank": 73,
-    "pid": "00-0039849",
-    "name": "Marvin Harrison Jr.",
-    "team": "HOU",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-    "game_id": "2026_01_BUF_HOU",
-    "proj": "5.4",
-    "bar": "25",
-    "act": "4.3",
     "cls": "text-danger",
     "inj": null
    },
@@ -2633,6 +2633,19 @@
    },
    {
     "rank": 78,
+    "pid": "00-0037801",
+    "name": "KaVontae Turpin",
+    "team": "DAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+    "game_id": "2026_01_DAL_NYG",
+    "proj": "4.7",
+    "bar": "22",
+    "act": "1.8",
+    "cls": "text-danger",
+    "inj": null
+   },
+   {
+    "rank": 79,
     "pid": "00-0036415",
     "name": "Van Jefferson",
     "team": "WAS",
@@ -2645,7 +2658,7 @@
     "inj": null
    },
    {
-    "rank": 79,
+    "rank": 80,
     "pid": "00-0041489",
     "name": "Germie Bernard",
     "team": "PIT",
@@ -2658,7 +2671,7 @@
     "inj": null
    },
    {
-    "rank": 80,
+    "rank": 81,
     "pid": "00-0037291",
     "name": "Jalen Nailor",
     "team": "LV",
@@ -2671,7 +2684,7 @@
     "inj": null
    },
    {
-    "rank": 81,
+    "rank": 82,
     "pid": "00-0038619",
     "name": "Andrei Iosivas",
     "team": "CIN",
@@ -2684,7 +2697,7 @@
     "inj": null
    },
    {
-    "rank": 82,
+    "rank": 83,
     "pid": "00-0032951",
     "name": "Laquon Treadwell",
     "team": "IND",
@@ -2693,19 +2706,6 @@
     "proj": "4.5",
     "bar": "21",
     "act": "0.0",
-    "cls": "text-danger",
-    "inj": null
-   },
-   {
-    "rank": 83,
-    "pid": "00-0037801",
-    "name": "KaVontae Turpin",
-    "team": "DAL",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-    "game_id": "2026_01_DAL_NYG",
-    "proj": "4.4",
-    "bar": "21",
-    "act": "1.8",
     "cls": "text-danger",
     "inj": null
    },
@@ -2794,7 +2794,7 @@
     "team": "CHI",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
     "game_id": "2026_01_CHI_CAR",
-    "proj": "4.3",
+    "proj": "4.2",
     "bar": "20",
     "act": "16.4",
     "cls": "text-success",
@@ -2815,19 +2815,6 @@
    },
    {
     "rank": 92,
-    "pid": "00-0038647",
-    "name": "Ronnie Bell",
-    "team": "ARI",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-    "game_id": "2026_01_ARI_LAC",
-    "proj": "4.2",
-    "bar": "20",
-    "act": null,
-    "cls": null,
-    "inj": null
-   },
-   {
-    "rank": 93,
     "pid": "00-0035021",
     "name": "Ashton Dulin",
     "team": "IND",
@@ -2837,6 +2824,19 @@
     "bar": "19",
     "act": "0.0",
     "cls": "text-danger",
+    "inj": null
+   },
+   {
+    "rank": 93,
+    "pid": "00-0038647",
+    "name": "Ronnie Bell",
+    "team": "ARI",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+    "game_id": "2026_01_ARI_LAC",
+    "proj": "4.0",
+    "bar": "19",
+    "act": null,
+    "cls": null,
     "inj": null
    },
    {
@@ -2939,7 +2939,7 @@
     "team": "ARI",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
     "game_id": "2026_01_ARI_LAC",
-    "proj": "20.1",
+    "proj": "19.2",
     "bar": "100",
     "act": "24.5",
     "cls": "text-success",
@@ -2953,7 +2953,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
     "game_id": "2026_01_BAL_IND",
     "proj": "17.1",
-    "bar": "85",
+    "bar": "89",
     "act": "10.3",
     "cls": "text-danger",
     "inj": null
@@ -2966,7 +2966,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
     "game_id": "2026_01_MIA_LV",
     "proj": "16.2",
-    "bar": "81",
+    "bar": "84",
     "act": "3.8",
     "cls": "text-danger",
     "inj": null
@@ -2979,7 +2979,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
     "game_id": "2026_01_SF_LA",
     "proj": "13.9",
-    "bar": "69",
+    "bar": "73",
     "act": "1.6",
     "cls": "text-danger",
     "inj": null
@@ -2992,7 +2992,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
     "game_id": "2026_01_CHI_CAR",
     "proj": "13.2",
-    "bar": "66",
+    "bar": "69",
     "act": "0.0",
     "cls": "text-danger",
     "inj": null
@@ -3005,7 +3005,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
     "game_id": "2026_01_SF_LA",
     "proj": "12.6",
-    "bar": "63",
+    "bar": "65",
     "act": "1.2",
     "cls": "text-danger",
     "inj": {
@@ -3022,7 +3022,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
     "game_id": "2026_01_TB_CIN",
     "proj": "12.4",
-    "bar": "62",
+    "bar": "64",
     "act": "5.6",
     "cls": "text-danger",
     "inj": null
@@ -3035,7 +3035,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
     "game_id": "2026_01_ATL_PIT",
     "proj": "11.7",
-    "bar": "58",
+    "bar": "61",
     "act": "0.0",
     "cls": "text-danger",
     "inj": null
@@ -3048,7 +3048,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
     "game_id": "2026_01_SF_LA",
     "proj": "10.7",
-    "bar": "53",
+    "bar": "56",
     "act": "3.2",
     "cls": "text-danger",
     "inj": {
@@ -3065,7 +3065,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
     "game_id": "2026_01_DEN_KC",
     "proj": "10.7",
-    "bar": "53",
+    "bar": "56",
     "act": "10.1",
     "cls": "text-danger",
     "inj": null
@@ -3078,7 +3078,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
     "game_id": "2026_01_NE_SEA",
     "proj": "9.8",
-    "bar": "49",
+    "bar": "51",
     "act": "5.6",
     "cls": "text-danger",
     "inj": null
@@ -3091,7 +3091,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
     "game_id": "2026_01_BAL_IND",
     "proj": "9.4",
-    "bar": "47",
+    "bar": "49",
     "act": "8.9",
     "cls": "text-danger",
     "inj": null
@@ -3104,7 +3104,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
     "game_id": "2026_01_NO_DET",
     "proj": "9.0",
-    "bar": "45",
+    "bar": "47",
     "act": "9.8",
     "cls": "text-success",
     "inj": null
@@ -3117,7 +3117,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
     "game_id": "2026_01_MIA_LV",
     "proj": "8.7",
-    "bar": "44",
+    "bar": "46",
     "act": "9.2",
     "cls": "text-success",
     "inj": null
@@ -3130,7 +3130,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
     "game_id": "2026_01_BUF_HOU",
     "proj": "8.7",
-    "bar": "43",
+    "bar": "45",
     "act": "7.5",
     "cls": "text-danger",
     "inj": null
@@ -3143,7 +3143,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
     "game_id": "2026_01_NO_DET",
     "proj": "8.3",
-    "bar": "41",
+    "bar": "43",
     "act": "14.4",
     "cls": "text-success",
     "inj": null
@@ -3156,7 +3156,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
     "game_id": "2026_01_CLE_JAX",
     "proj": "8.2",
-    "bar": "41",
+    "bar": "43",
     "act": "4.1",
     "cls": "text-danger",
     "inj": null
@@ -3169,7 +3169,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
     "game_id": "2026_01_WAS_PHI",
     "proj": "8.1",
-    "bar": "40",
+    "bar": "42",
     "act": "23.7",
     "cls": "text-success",
     "inj": null
@@ -3182,7 +3182,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
     "game_id": "2026_01_NE_SEA",
     "proj": "8.1",
-    "bar": "40",
+    "bar": "42",
     "act": "3.3",
     "cls": "text-danger",
     "inj": {
@@ -3199,7 +3199,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
     "game_id": "2026_01_ATL_PIT",
     "proj": "8.0",
-    "bar": "40",
+    "bar": "42",
     "act": "15.6",
     "cls": "text-success",
     "inj": null
